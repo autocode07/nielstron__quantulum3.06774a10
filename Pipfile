@@ -1,0 +1,24 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+inflect = "*"
+numpy = "*"
+scipy = "*"
+sklearn = "*"
+wikipedia = "*"
+stemming = "*"
+num2words = "*"
+joblib = "*"
+quantulum3 = {editable = true,path = "."}
+
+[dev-packages]
+coverage = "*"
+pymagnitude = "*"
+black = "*"
+hypothesis = "*"
+
+[requires]
+python_version = "3.8"
